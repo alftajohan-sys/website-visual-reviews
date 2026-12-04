@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Visual Reviews — Design Archive &amp; Comparison Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/gallery.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="./index.html" class="brand">
+        <span class="brand__title">Website Visual Reviews</span>
+        <span class="brand__tag">Archive</span>
+      </a>
+      <nav class="top-nav" aria-label="Projects">
+        <a href="./index.html" aria-current="page">All Projects</a>
+        <a href="./projects/folkets-hus/index.html">Folkets Hus</a>
+        <a href="./projects/folkets-hus/stage-4-5/index.html">Latest: Stage 4.5</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero__kicker">Permanent Visual Review System</div>
+      <h1 class="hero__title">Website Design Stages &amp; Screenshot Archive</h1>
+      <p class="hero__lead">
+        A dedicated, public visual-review gallery preserving desktop and mobile full-page screenshots across website design iterations. Every design stage is kept permanently so earlier and newer versions can always be compared side by side.
+      </p>
+      <div class="hero__meta">
+        <span><strong>Contents:</strong> Visual screenshots &amp; galleries only</span>
+        <span><strong>History policy:</strong> Append-only per stage (never overwrite prior stages)</span>
+        <span><strong>Projects tracked:</strong> 4</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-band">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-sub">Select a project to inspect published design stages and compare desktop and mobile views.</p>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <article class="project-card">
+          <div>
+            <div class="project-card__top">
+              <span class="pill pill--live">1 Published Stage</span>
+              <span style="font-size:0.8rem; color:var(--ink-muted);">10 screenshots</span>
+            </div>
+            <h3>Folkets Hus Edsbyn</h3>
+            <p>
+              Five-page local venue website in Swedish rooted in Edsbyn, Hälsingland. Stage 4.5 full website design expansion is published with desktop (1440 px) and mobile (390 px) previews.
+            </p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+            <a href="./projects/folkets-hus/stage-4-5/index.html" class="btn btn--primary">Open Stage 4.5 &rarr;</a>
+            <a href="./projects/folkets-hus/index.html" class="btn btn--outline">All stages</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card__top">
+              <span class="pill pill--pending">Ready for Uploads</span>
+              <span style="font-size:0.8rem; color:var(--ink-muted);">0 stages yet</span>
+            </div>
+            <h3>IP Gymmet</h3>
+            <p>
+              Reserved project archive folder (<code>projects/ip-gymmet/</code>) ready to host future desktop and mobile design-stage screenshots.
+            </p>
+          </div>
+          <div>
+            <a href="https://github.com/alftajohan-sys/website-visual-reviews/tree/main/projects/ip-gymmet" class="btn btn--outline" target="_blank" rel="noopener noreferrer">View folder on GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card__top">
+              <span class="pill pill--pending">Ready for Uploads</span>
+              <span style="font-size:0.8rem; color:var(--ink-muted);">0 stages yet</span>
+            </div>
+            <h3>Hälsinge Digital</h3>
+            <p>
+              Reserved project archive folder (<code>projects/halsinge-digital/</code>) ready to host future visual design reviews and stage comparisons.
+            </p>
+          </div>
+          <div>
+            <a href="https://github.com/alftajohan-sys/website-visual-reviews/tree/main/projects/halsinge-digital" class="btn btn--outline" target="_blank" rel="noopener noreferrer">View folder on GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card__top">
+              <span class="pill pill--pending">Ready for Uploads</span>
+              <span style="font-size:0.8rem; color:var(--ink-muted);">0 stages yet</span>
+            </div>
+            <h3>Cherry Kitchen</h3>
+            <p>
+              Reserved project archive folder (<code>projects/cherry-kitchen/</code>) ready to host future website design screenshots and stage notes.
+            </p>
+          </div>
+          <div>
+            <a href="https://github.com/alftajohan-sys/website-visual-reviews/tree/main/projects/cherry-kitchen" class="btn btn--outline" target="_blank" rel="noopener noreferrer">View folder on GitHub</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="note-box" style="margin-top:2rem;">
+        <strong>Scope &amp; Safety Notice:</strong> This public repository stores static review screenshots and lightweight gallery navigation only. It never contains client website source code, private documentation, customer data, credentials, or environment files. See <code>PUBLISHING_WORKFLOW.md</code> in the repository root for the permanent workflow used when publishing new design stages.
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>Website Visual Reviews · Public Screenshot Archive</span>
+      <span>Hosted via GitHub Pages · <a href="https://github.com/alftajohan-sys/website-visual-reviews" target="_blank" rel="noopener noreferrer">GitHub Repository</a></span>
+    </div>
+  </footer>
+</body>
+</html>
